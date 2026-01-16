@@ -34,3 +34,28 @@ Search EC2 in the search bar the at top.
 
 8. It will take a few minutes to initialize
 
+## SSH-ing into your newly created instance from a windows machine. 
+
+1. In the tab initially created when you launched AWS from canvas (the one with the V logo) go into details.
+
+2. Go into Show.
+
+3. Download the .pem file. 
+
+4. Go into file explorer and launch the terminal from the directory where your .pem file is stored. 
+
+5. Enter the following `ssh -i <filename>.pem ec2-user@<public-ip-address>`
+
+6. You should now be in your AWS box. 
+
+
+
+
+
+
+
+
+
+
+
+
