@@ -42,6 +42,7 @@ The second component involves creating a security group, which functions as a vi
 
 * Choose SSH from the Type list. In the Source box, choose My IP to automatically populate the field with the public IPv4 address of your local computer. Alternatively, choose Custom and specify the public IPv4 address of your network in CIDR notation using the IP network you documented above ( Format example: 203.0.113.0/24).
 
+8. Now select **Create Security Group** and you are done!
 
 
 
