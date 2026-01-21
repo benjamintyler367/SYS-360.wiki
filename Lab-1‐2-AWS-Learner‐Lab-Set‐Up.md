@@ -6,5 +6,46 @@ The second component involves creating a security group, which functions as a vi
 # Lab
 ## Create a key pair
 
+1. Launch the AWS console through canvas. AWS Academy Learner Lab > modules > Launch AWS Academy Learner Lab > Click the AWS logo after it turns green. 
+
+2. Launch an EC2 instance.
+
+3. Choose Key Pairs on the side menu.
+
+4. Choose Create Key Pair.
+
+5. Put in a descriptive name and save it as a .pem file
+
+6. It will automatically download, save this key in a safe place such as a cloud storage platform. 
+
+7. If you plan on using this key on a Linux or Mac computer run the following command to edit the permissions so that it can be used. ``chmod 400 my-key-pair.pem`` replace ``my-key-pair.pem`` with the name of your .pem file though. 
+
 ## Create a security group 
+
+1. Find your IP address using [Check IP](https://checkip.amazonaws.com/)
+
+2. Make sure that the correct region is selected. Mine is US-East-1
+
+3. Select **Security Groups** in the side panel. 
+
+4. Select **Create security group**
+
+5. Enter a name for the security group, for me this was the format I used: Firstname_Lab-Number_SG_server-name
+
+6. Use the default VPC
+
+7. Inside of inbound rules add the following rules:
+
+* Choose HTTP from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+
+* Choose HTTPS from the Type list, and make sure that Source is set to Anywhere (0.0.0.0/0).
+
+* Choose SSH from the Type list. In the Source box, choose My IP to automatically populate the field with the public IPv4 address of your local computer. Alternatively, choose Custom and specify the public IPv4 address of your network in CIDR notation using the IP network you documented above ( Format example: 203.0.113.0/24).
+
+
+
+
+
+
+
 
